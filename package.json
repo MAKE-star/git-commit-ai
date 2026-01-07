@@ -1,0 +1,51 @@
+{
+  "name": "git-commit-ai-ollama",
+  "version": "1.0.0",
+  "description": "Free AI-powered git commit message generator using Ollama - runs locally with no API costs",
+  "main": "dist/index.js",
+  "bin": {
+    "git-commit-ai": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "ai",
+    "ollama",
+    "cli",
+    "conventional-commits",
+    "automation",
+    "developer-tools"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/git-commit-ai-ollama.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/git-commit-ai-ollama/issues"
+  },
+  "homepage": "https://github.com/yourusername/git-commit-ai-ollama#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "simple-git": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
