@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Development Services Agreement</title>
+    <style>
+        @media print {
+            body { margin: 0; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px double #333;
+        }
+        
+        .parties {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #333;
+        }
+        
+        .party {
+            margin-bottom: 20px;
+        }
+        
+        .party-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-number {
+            font-weight: bold;
+            font-size: 18px;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+        }
+        
+        .subsection {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .subsection-title {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        ul, ol {
+            margin-left: 40px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .checkbox {
+            margin-right: 8px;
+        }
+        
+        input[type="text"],
+        textarea {
+            border: none;
+            border-bottom: 1px solid #333;
+            background: transparent;
+            font-family: inherit;
+            padding: 2px 5px;
+            min-width: 200px;
+        }
+        
+        .editable {
+            background: #fffef0;
+        }
+        
+        .signature-section {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #333;
+        }
+        
+        .signature-box {
+            margin-bottom: 40px;
+        }
+        
+        .signature-line {
+            border-top: 1px solid #333;
+            margin-top: 50px;
+            margin-bottom: 5px;
+        }
+        
+        .button-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .print-btn {
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .print-btn:hover {
+            background: #333;
+        }
+        
+        .disclaimer {
+            margin-top: 40px;
+            padding: 20px;
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 5px;
+            font-size: 14px;
+            font-style: italic;
+            text-align: center;
+        }
+        
+        strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container no-print">
+        <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    
+    <div class="container">
+        <div class="title">
+            SOFTWARE DEVELOPMENT SERVICES AGREEMENT
+        </div>
+        
+        <p style="margin-bottom: 30px;">
+            <strong>THIS AGREEMENT</strong> is made on <input type="text" class="editable" placeholder="January 09, 2025" style="width: 180px;"> ("Effective Date")
+        </p>
+        
+        <div class="parties">
+            <div class="party">
+                <div class="party-title">BETWEEN:</div>
+                <p>
+                    <strong>MAYOPO ADEOYE</strong> ("Developer")<br>
+                    Address: 21, Adetayo Osho Street, Akoka, Lagos<br>
+                    Email: adeoyemayopoelijah@gmail.com<br>
+                    Phone: +234 905 236 8651<br>
+                    Portfolio: https://mayopo.netlify.app/
+                </p>
+            </div>
+            
+            <div class="party">
+                <div class="party-title">AND:</div>
+                <p>
+                    <strong><input type="text" class="editable" placeholder="CLIENT NAME" style="min-width: 300px;"></strong> ("Client")<br>
+                    Company: <input type="text" class="editable" placeholder="Company Name"><br>
+                    Address: <input type="text" class="editable" placeholder="Client Address" style="min-width: 400px;"><br>
+                    Email: <input type="text" class="editable" placeholder="client@email.com"><br>
+                    Phone: <input type="text" class="editable" placeholder="+234...">
+                </p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">1. PROJECT SCOPE</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">1.1 Project Description</div>
+                <p>The Developer agrees to provide software development services for the following project:</p>
+                <p style="margin-top: 15px;">
+                    <strong>Project Name:</strong> <input type="text" class="editable" placeholder="Enter project name" style="min-width: 400px;">
+                </p>
+                <p style="margin-top: 15px;"><strong>Deliverables:</strong></p>
+                <ul>
+                    <li><input type="checkbox" class="checkbox"> <input type="text" class="editable" placeholder="Deliverable 1" style="min-width: 500px;"></li>
+                    <li><input type="checkbox" class="checkbox"> <input type="text" class="editable" placeholder="Deliverable 2" style="min-width: 500px;"></li>
+                    <li><input type="checkbox" class="checkbox"> <input type="text" class="editable" placeholder="Deliverable 3" style="min-width: 500px;"></li>
+                    <li><input type="checkbox" class="checkbox"> <input type="text" class="editable" placeholder="Additional deliverable" style="min-width: 500px;"></li>
+                </ul>
+                <p style="margin-top: 15px;">
+                    <strong>Technologies:</strong> <input type="text" class="editable" placeholder="e.g., React, Node.js, MongoDB" style="min-width: 500px;">
+                </p>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">1.2 Project Timeline</div>
+                <ul style="list-style: none;">
+                    <li><strong>Start Date:</strong> <input type="text" class="editable" placeholder="e.g., January 15, 2025" style="width: 200px;"></li>
+                    <li><strong>Estimated Completion Date:</strong> <input type="text" class="editable" placeholder="e.g., March 15, 2025" style="width: 200px;"></li>
+                    <li><strong>Key Milestones:</strong> <input type="text" class="editable" placeholder="List major milestones" style="min-width: 450px;"></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section page-break">
+            <div class="section-number">2. COMPENSATION AND PAYMENT TERMS</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">2.1 Project Fee</div>
+                <p>The total project fee is <strong>₦<input type="text" class="editable" placeholder="Amount" style="width: 150px;"></strong> (<input type="text" class="editable" placeholder="Amount in words" style="min-width: 300px;"> Naira).</p>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">2.2 Payment Schedule</div>
+                <ul style="list-style: none;">
+                    <li><input type="checkbox" class="checkbox"> <strong>Option A - Milestone-based:</strong></li>
+                </ul>
+                <ul style="margin-left: 60px;">
+                    <li><input type="text" class="editable" placeholder="50" style="width: 50px;">% (₦<input type="text" class="editable" placeholder="Amount" style="width: 120px;">) upon signing this agreement</li>
+                    <li><input type="text" class="editable" placeholder="25" style="width: 50px;">% (₦<input type="text" class="editable" placeholder="Amount" style="width: 120px;">) upon <input type="text" class="editable" placeholder="Milestone 1"></li>
+                    <li><input type="text" class="editable" placeholder="25" style="width: 50px;">% (₦<input type="text" class="editable" placeholder="Amount" style="width: 120px;">) upon <input type="text" class="editable" placeholder="Milestone 2 / Completion"></li>
+                </ul>
+                
+                <ul style="list-style: none; margin-top: 15px;">
+                    <li><input type="checkbox" class="checkbox"> <strong>Option B - Hourly Rate:</strong></li>
+                </ul>
+                <ul style="margin-left: 60px;">
+                    <li>Hourly Rate: ₦<input type="text" class="editable" placeholder="5000" style="width: 100px;"> per hour</li>
+                    <li>Estimated Hours: <input type="text" class="editable" placeholder="80" style="width: 100px;"> hours</li>
+                    <li>Payment due: <input type="text" class="editable" placeholder="Weekly/Bi-weekly/Monthly"></li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">2.3 Payment Method</div>
+                <p>Payments shall be made via bank transfer to:</p>
+                <ul style="list-style: none; margin-top: 10px;">
+                    <li><strong>Bank Name:</strong> <input type="text" class="editable" placeholder="Your bank name"></li>
+                    <li><strong>Account Name:</strong> MAYOPO ADEOYE</li>
+                    <li><strong>Account Number:</strong> <input type="text" class="editable" placeholder="Your account number"></li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">2.4 Late Payment</div>
+                <p>Payments not received within <input type="text" class="editable" placeholder="15" style="width: 40px;"> days of the due date will incur a late fee of <input type="text" class="editable" placeholder="5" style="width: 40px;">% per month.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">3. DEVELOPER RESPONSIBILITIES</div>
+            <p>The Developer agrees to:</p>
+            <ul>
+                <li>Deliver high-quality, functional software that meets the agreed specifications</li>
+                <li>Provide regular progress updates (frequency: <input type="text" class="editable" placeholder="weekly" style="width: 100px;">)</li>
+                <li>Use industry-standard development practices and security measures</li>
+                <li>Conduct testing and debugging before delivery</li>
+                <li>Provide <input type="text" class="editable" placeholder="30" style="width: 40px;"> hours of post-launch support and bug fixes</li>
+                <li>Maintain confidentiality of all project-related information</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">4. CLIENT RESPONSIBILITIES</div>
+            <p>The Client agrees to:</p>
+            <ul>
+                <li>Provide all necessary project requirements, content, and assets in a timely manner</li>
+                <li>Respond to Developer queries within <input type="text" class="editable" placeholder="2" style="width: 30px;"> business days</li>
+                <li>Provide access to necessary accounts, credentials, and systems as required</li>
+                <li>Make timely payments according to the agreed schedule</li>
+                <li>Provide clear and constructive feedback during review periods</li>
+                <li>Assign a point of contact for all project communications</li>
+            </ul>
+        </div>
+        
+        <div class="section page-break">
+            <div class="section-number">5. INTELLECTUAL PROPERTY RIGHTS</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">5.1 Ownership Upon Payment</div>
+                <p>Upon receipt of full payment, all intellectual property rights for the custom-developed software shall transfer to the Client, including:</p>
+                <ul>
+                    <li>Source code</li>
+                    <li>Documentation</li>
+                    <li>Design files</li>
+                    <li>Custom-built features</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">5.2 Developer Portfolio Rights</div>
+                <p>The Developer retains the right to:</p>
+                <ul>
+                    <li>Display the project in their portfolio and marketing materials</li>
+                    <li>Reference the project in professional contexts</li>
+                    <li>Use general knowledge and techniques learned during the project</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">5.3 Third-Party Components</div>
+                <p>Any third-party libraries, frameworks, or open-source components remain under their original licenses.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">6. CONFIDENTIALITY</div>
+            <p>Both parties agree to:</p>
+            <ul>
+                <li>Keep all confidential information private during and after the project</li>
+                <li>Not disclose project details, trade secrets, or proprietary information to third parties</li>
+                <li>Use confidential information solely for the purposes of this agreement</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">7. WARRANTIES AND LIMITATIONS</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">7.1 Developer Warranties</div>
+                <p>The Developer warrants that:</p>
+                <ul>
+                    <li>Work will be performed professionally and competently</li>
+                    <li>Delivered software will substantially conform to agreed specifications</li>
+                    <li>Developer has the right to enter into this agreement</li>
+                    <li>Work will not infringe on third-party intellectual property rights</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">7.2 Warranty Period</div>
+                <p>The Developer provides a <strong><input type="text" class="editable" placeholder="30" style="width: 40px;">-day warranty</strong> from the date of final delivery to fix bugs or errors in the delivered software at no additional cost.</p>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">7.3 Limitations</div>
+                <p>The Developer is not liable for:</p>
+                <ul>
+                    <li>Issues arising from Client modifications to the code</li>
+                    <li>Third-party service failures or API changes</li>
+                    <li>Hosting, server, or infrastructure issues</li>
+                    <li>Data loss due to Client actions</li>
+                    <li>Damages exceeding the total project fee</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section page-break">
+            <div class="section-number">8. REVISIONS AND CHANGE REQUESTS</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">8.1 Included Revisions</div>
+                <p>The project fee includes <strong><input type="text" class="editable" placeholder="2" style="width: 30px;"> rounds</strong> of revisions per deliverable.</p>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">8.2 Additional Changes</div>
+                <p>Changes beyond the agreed scope will be handled as follows:</p>
+                <ul>
+                    <li>Change requests must be submitted in writing</li>
+                    <li>Developer will provide a time and cost estimate</li>
+                    <li>Work will commence upon Client approval</li>
+                    <li>Additional charges: ₦<input type="text" class="editable" placeholder="Rate" style="width: 100px;"> per hour or as quoted</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">9. TERMINATION</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">9.1 Termination by Client</div>
+                <p>Client may terminate this agreement by providing <input type="text" class="editable" placeholder="14" style="width: 30px;"> days written notice. Client agrees to:</p>
+                <ul>
+                    <li>Pay for all work completed up to termination date</li>
+                    <li>Pay for any non-refundable expenses incurred</li>
+                    <li>Receive deliverables completed as of termination date</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">9.2 Termination by Developer</div>
+                <p>Developer may terminate this agreement if:</p>
+                <ul>
+                    <li>Client fails to make payment within <input type="text" class="editable" placeholder="30" style="width: 30px;"> days of due date</li>
+                    <li>Client breaches material terms of this agreement</li>
+                    <li>Project is delayed by Client for more than <input type="text" class="editable" placeholder="30" style="width: 30px;"> days</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-number">10. GENERAL PROVISIONS</div>
+            
+            <div class="subsection">
+                <div class="subsection-title">10.1 Governing Law</div>
+                <p>This agreement shall be governed by the laws of the Federal Republic of Nigeria.</p>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">10.2 Dispute Resolution</div>
+                <p>Any disputes shall be resolved through:</p>
+                <ol>
+                    <li>Good-faith negotiation</li>
+                    <li>Mediation (if negotiation fails)</li>
+                    <li>Arbitration or legal proceedings in Lagos, Nigeria</li>
+                </ol>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-title">10.3 Independent Contractor</div>
+                <p>The Developer is an independent contractor, not an employee of the Client.</p>
+            </div>
+        </div>
+        
+        <div class="signature-section page-break">
+            <div class="section-number">ACCEPTANCE</div>
+            <p style="margin-bottom: 40px;">By signing below, both parties agree to the terms and conditions outlined in this Software Development Services Agreement.</p>
+            
+            <div class="signature-box">
+                <p><strong>DEVELOPER:</strong></p>
+                <div class="signature-line"></div>
+                <p>Signature</p>
+                <p style="margin-top: 15px;"><strong>Name:</strong> MAYOPO ADEOYE</p>
+                <p><strong>Date:</strong> <input type="text" class="editable" placeholder="January 09, 2025" style="width: 180px;"></p>
+            </div>
+            
+            <div class="signature-box">
+                <p><strong>CLIENT:</strong></p>
+                <div class="signature-line"></div>
+                <p>Signature</p>
+                <p style="margin-top: 15px;"><strong>Name:</strong> <input type="text" class="editable" placeholder="Client Name"></p>
+                <p><strong>Title:</strong> <input type="text" class="editable" placeholder="Client Title"></p>
+                <p><strong>Date:</strong> <input type="text" class="editable" placeholder="January 09, 2025" style="width: 180px;"></p>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <p><strong>COMPANY SEAL (if applicable):</strong></p>
+                <div style="width: 200px; height: 100px; border: 2px dashed #ccc; margin-top: 10px;"></div>
+            </div>
+        </div>
+        
+        <div class="disclaimer">
+            <strong>LEGAL DISCLAIMER:</strong> This is a legally binding agreement. Both parties are advised to seek legal counsel before signing.
+        </div>
+    </div>
+</body>
+</html>

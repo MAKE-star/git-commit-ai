@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - Mayopo Adeoye</title>
+    <style>
+        @media print {
+            body { margin: 0; }
+            .no-print { display: none; }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        
+        .developer-info {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .developer-info strong {
+            color: #2c3e50;
+            font-size: 18px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .invoice-details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .invoice-meta div {
+            margin-bottom: 8px;
+        }
+        
+        .invoice-meta strong {
+            color: #2c3e50;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .bill-to {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .bill-to div {
+            margin-bottom: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        
+        th {
+            background: #2c3e50;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .text-right {
+            text-align: right;
+        }
+        
+        .totals {
+            margin-left: auto;
+            width: 350px;
+            margin-top: 20px;
+        }
+        
+        .totals-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .total-final {
+            background: #2c3e50;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        
+        .payment-info {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .payment-info div {
+            margin-bottom: 8px;
+        }
+        
+        .notes {
+            background: #fff9e6;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #f39c12;
+            font-size: 14px;
+        }
+        
+        .notes ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .notes li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .button-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .print-btn {
+            background: #2c3e50;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .print-btn:hover {
+            background: #34495e;
+        }
+        
+        input[type="text"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+        
+        .editable {
+            background: #fffef0;
+        }
+        
+        .field-inline {
+            display: inline-block;
+            min-width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container no-print">
+        <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>INVOICE</h1>
+            <div class="developer-info">
+                <strong>MAYOPO ADEOYE</strong>
+                Full Stack Developer<br>
+                21, Adetayo Osho Street, Akoka, Lagos<br>
+                Email: adeoyemayopoelijah@gmail.com<br>
+                Phone: +234 905 236 8651<br>
+                Portfolio: <a href="https://mayopo.netlify.app/">https://mayopo.netlify.app/</a>
+            </div>
+        </div>
+        
+        <div class="invoice-details">
+            <div class="invoice-meta">
+                <div><strong>Invoice No:</strong> <input type="text" class="editable field-inline" placeholder="INV-2025-001"></div>
+                <div><strong>Date:</strong> <input type="text" class="editable field-inline" placeholder="January 09, 2025"></div>
+                <div><strong>Due Date:</strong> <input type="text" class="editable field-inline" placeholder="January 24, 2025"></div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">BILL TO:</div>
+            <div class="bill-to">
+                <div><strong>Client Name:</strong> <input type="text" class="editable" placeholder="Enter client name"></div>
+                <div><strong>Company:</strong> <input type="text" class="editable" placeholder="Enter company name"></div>
+                <div><strong>Address:</strong> <input type="text" class="editable" placeholder="Enter address"></div>
+                <div><strong>Email:</strong> <input type="text" class="editable" placeholder="Enter email"></div>
+                <div><strong>Phone:</strong> <input type="text" class="editable" placeholder="Enter phone number"></div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">PROJECT DETAILS:</div>
+            <div><strong>Project Name:</strong> <input type="text" class="editable" placeholder="Enter project name"></div>
+            <div style="margin-top: 10px;"><strong>Description:</strong> <textarea class="editable" rows="2" placeholder="Brief project description"></textarea></div>
+            <div style="margin-top: 10px;"><strong>Period:</strong> <input type="text" class="editable field-inline" placeholder="Start date"> to <input type="text" class="editable field-inline" placeholder="End date"></div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">SERVICES PROVIDED:</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th style="width: 120px;">Quantity</th>
+                        <th style="width: 120px;">Rate (₦)</th>
+                        <th style="width: 120px;" class="text-right">Amount (₦)</th>
+                    </tr>
+                </thead>
+                <tbody id="services">
+                    <tr>
+                        <td><input type="text" class="editable" placeholder="e.g., Full Stack Development"></td>
+                        <td><input type="text" class="editable" placeholder="e.g., 80 hours"></td>
+                        <td><input type="text" class="editable" placeholder="5000"></td>
+                        <td class="text-right"><input type="text" class="editable" placeholder="400000"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" class="editable" placeholder="Service description"></td>
+                        <td><input type="text" class="editable" placeholder="Hours/Fixed"></td>
+                        <td><input type="text" class="editable" placeholder="0"></td>
+                        <td class="text-right"><input type="text" class="editable" placeholder="0"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" class="editable" placeholder="Service description"></td>
+                        <td><input type="text" class="editable" placeholder="Hours/Fixed"></td>
+                        <td><input type="text" class="editable" placeholder="0"></td>
+                        <td class="text-right"><input type="text" class="editable" placeholder="0"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" class="editable" placeholder="Service description"></td>
+                        <td><input type="text" class="editable" placeholder="Hours/Fixed"></td>
+                        <td><input type="text" class="editable" placeholder="0"></td>
+                        <td class="text-right"><input type="text" class="editable" placeholder="0"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="totals">
+                <div class="totals-row">
+                    <span>Subtotal:</span>
+                    <span>₦<input type="text" class="editable" placeholder="400000" style="width: 120px; text-align: right;"></span>
+                </div>
+                <div class="totals-row">
+                    <span>Tax/VAT (if applicable):</span>
+                    <span>₦<input type="text" class="editable" placeholder="0" style="width: 120px; text-align: right;"></span>
+                </div>
+                <div class="totals-row">
+                    <span>Discount:</span>
+                    <span>-₦<input type="text" class="editable" placeholder="0" style="width: 120px; text-align: right;"></span>
+                </div>
+                <div class="total-final">
+                    <span>TOTAL DUE:</span>
+                    <span>₦<input type="text" class="editable" placeholder="400000" style="width: 150px; text-align: right; background: transparent; color: white; border-color: white;"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">PAYMENT INFORMATION:</div>
+            <div class="payment-info">
+                <div><strong>Bank Name:</strong> <input type="text" class="editable" placeholder="Your bank name"></div>
+                <div><strong>Account Name:</strong> MAYOPO ADEOYE</div>
+                <div><strong>Account Number:</strong> <input type="text" class="editable" placeholder="Your account number"></div>
+                <div><strong>Payment Terms:</strong> <input type="text" class="editable" placeholder="Net 15 days"></div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">NOTES:</div>
+            <div class="notes">
+                <ul>
+                    <li>Payment is due within 15 days of invoice date</li>
+                    <li>Late payments may incur a 5% monthly interest charge</li>
+                    <li>Please reference the Invoice Number when making payment</li>
+                    <li>For any questions regarding this invoice, please contact me at adeoyemayopoelijah@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Thank you for your business!</strong></p>
+            <p style="margin-top: 10px; font-size: 12px;">This invoice represents professional software development services rendered by Mayopo Adeoye</p>
+        </div>
+    </div>
+</body>
+</html>
